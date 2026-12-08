@@ -1,0 +1,183 @@
+transaction_id,invoice_date,invoice_number,vendor,department,expense_account,description,subtotal,tax_amount,approved_amount,payment_amount,payment_method,due_date,paid_date,status
+TXN-00001,2026-03-04,INV-2026-0001,Office Depot,Sales,Office Supplies,Office Supplies purchase,150.75,7.54,158.29,158.29,Corporate Card,2026-04-18,2026-04-18,Paid
+TXN-00002,2026-05-03,INV-2026-0002,FedEx,It,Shipping,Shipping purchase,417.31,20.87,438.18,438.18,ACH,2026-06-17,2026-06-26,Paid
+TXN-00003,2026-07-31,INV-2026-0003,Grainger,Finance,Facilities,Facilities purchase,1551.76,0.0,1551.76,1551.76,Wire,2026-08-30,2026-08-18,Paid
+TXN-00004,2026-07-01,INV-2026-0004,Microsoft,Finance,Software,Software purchase,481.96,24.1,506.06,506.06,Check,2026-07-16,2026-07-22,Paid
+TXN-00005,2026-01-29,INV-2026-0005,Marriott,Sales,Travel,Travel purchase,1189.19,59.46,1248.65,,ACH,2026-03-15,,Open
+TXN-00006,2026-03-12,INV-2026-0006,Enterprise Rent-A-Car,Operations,Travel,Travel purchase,546.49,0.0,546.49,546.49,Wire,2026-04-26,2026-05-04,Paid
+TXN-00007,2026-03-12,INV-2026-0007,CDW,It,IT Equipment,IT Equipment purchase,846.86,0.0,846.86,,Corporate Card,2026-04-26,,Open
+TXN-00008,2026-01-25,INV-2026-0008,UPS,Sales,Shipping,Shipping purchase,526.32,36.84,563.16,563.16,Corporate Card,2026-02-09,2026-02-15,Paid
+TXN-00009,2026-02-13,INV-2026-0009,Enterprise Rent-A-Car,Finance,Travel,Travel purchase,487.99,0.0,487.99,487.99,Check,2026-02-28,2026-02-21,Paid
+TXN-00010,2026-06-18,INV-2026-0010,Dell Technologies,Finance,IT Equipment,IT Equipment purchase,4273.09,0.0,4273.09,4273.09,ACH,2026-07-18,2026-07-06,Paid
+TXN-00011,2026-02-20,INV-2026-0011,Microsoft,It,Software,Software purchase,1267.95,0.0,1267.95,1267.95,Corporate Card,2026-04-06,2026-04-09,Paid
+TXN-00012,2026-02-18,INV-2026-0012,Grainger,It,Facilities,Facilities purchase,210.64,14.74,225.38,225.38,Wire,2026-03-20,2026-03-24,Paid
+TXN-00013,2026-04-01,,Deloitte Consulting,It,Professional Fees,Professional Fees purchase,4656.73,232.84,4889.57,4889.57,Wire,2026-04-16,2026-04-25,Paid
+TXN-00014,2026-01-08,INV-2026-0014,FedEx,It,Shipping,Shipping purchase,399.02,27.93,426.95,426.95,Corporate Card,2026-02-07,2026-02-09,Paid
+TXN-00015,2026-03-24,INV-2026-0015,Enterprise Rent-A-Car,It,Travel,Travel purchase,406.01,28.42,434.43,434.43,Corporate Card,2026-05-08,2026-05-04,Paid
+TXN-00016,2026-07-23,INV-2026-0016,CDW,Operations,IT Equipment,IT Equipment purchase,3831.16,191.56,4022.72,,Corporate Card,2026-09-06,,Open
+TXN-00017,2026-04-30,INV-2026-0017,Adobe,Operations,Software,Software purchase,96.89,4.84,101.73,101.73,Check,2026-05-15,2026-05-24,Paid
+TXN-00018,2026-02-10,INV-2026-0018,Cintas,It,Facilities,Facilities purchase,907.59,45.38,952.97,952.97,ACH,2026-03-12,2026-03-26,Paid
+TXN-00019,2026-01-07,INV-2026-0019,CDW,Finance,IT Equipment,IT Equipment purchase,3763.65,188.18,3951.83,3951.83,Corporate Card,2026-02-21,2026-02-21,Paid
+TXN-00020,2026-08-08,INV-2026-0020,Delta Air Lines,Finance,Travel,Travel purchase,471.15,0.0,471.15,,Corporate Card,2026-09-07,,Open
+TXN-00021,2026-03-24,INV-2026-0021,FedEx,Finance,Shipping,Shipping purchase,97.02,6.79,103.81,103.81,Check,2026-05-08,2026-05-12,Paid
+TXN-00022,2026-02-15,INV-2026-0022,Robert Half,Human Resources,Professional Fees,Professional Fees purchase,4288.79,214.44,4503.23,4503.23,Wire,2026-04-01,2026-04-07,Paid
+TXN-00023,2026-01-07,INV-2026-0023,Amazon Business,Finance,Office Supplies,Office Supplies purchase,1187.43,83.12,1270.55,1270.55,Corporate Card,2026-02-06,2026-02-18,Paid
+TXN-00024,2026-07-18,INV-2026-0024,UPS,Finance,Shipping,Shipping purchase,265.74,13.29,279.03,279.03,Wire,2026-08-02,2026-08-14,Paid
+TXN-00025,2026-05-11,INV-2026-0025,UPS,Sales,Shipping,Shipping purchase,497.65,0.0,497.65,497.65,Corporate Card,2026-06-25,2026-06-29,Paid
+TXN-00026,2026-07-01,INV-2026-0026,Office Depot,Finance,Office Supplies,Office Supplies purchase,460.07,0.0,460.07,460.07,Wire,2026-07-16,2026-07-22,Paid
+TXN-00027,2026-01-03,INV-2026-0027,Adobe,Finance,Software,Software purchase,161.37,11.3,172.67,172.67,Wire,2026-01-18,2026-01-30,Paid
+TXN-00028,2026-07-16,INV-2026-0028,Deloitte Consulting,Operations,Professional Fees,Professional Fees purchase,1724.84,86.24,1811.08,1811.08,Check,2026-07-31,2026-08-03,Paid
+TXN-00029,2026-01-20,INV-2026-0029,Deloitte Consulting,It,Professional Fees,Professional Fees purchase,6905.59,0.0,6905.59,6905.59,Corporate Card,2026-02-04,2026-01-26,Paid
+TXN-00030,2026-06-10,INV-2026-0030,Deloitte Consulting,Sales,Professional Fees,Professional Fees purchase,3046.03,0.0,3046.03,3046.03,Check,2026-07-10,2026-07-17,Paid
+TXN-00031,2026-06-03,INV-2026-0031,FedEx,Human Resources,Shipping,Shipping purchase,409.47,0.0,409.47,409.47,Wire,2026-06-18,2026-06-21,Paid
+TXN-00032,2026-08-19,INV-2026-0032,Marriott,Sales,Travel,Travel purchase,720.38,36.02,756.4,731.4,Check,2026-10-03,2026-10-15,Paid
+TXN-00033,2026-03-17,INV-2026-0033,Robert Half,Operations,Professional Fees,Professional Fees purchase,2676.78,0.0,2676.78,2676.78,Check,2026-05-01,2026-05-10,Paid
+TXN-00034,2026-07-31,INV-2026-0034,Enterprise Rent-A-Car,Human Resources,Travel,Travel purchase,416.39,0.0,416.39,,Wire,2026-08-30,,Open
+TXN-00035,2026-02-03,INV-2026-0035,Deloitte Consulting,It,Professional Fees,Professional Fees purchase,6413.02,448.91,6861.93,6861.93,Corporate Card,2026-02-18,2026-03-06,Paid
+TXN-00036,2026-05-12,INV-2026-0036,Delta Air Lines,Sales,Travel,Travel purchase,232.36,16.27,248.63,,Wire,2026-05-27,,Open
+TXN-00037,2026-06-23,INV-2026-0037,CDW,Operations,IT Equipment,IT Equipment purchase,4064.59,0.0,4064.59,4064.59,ACH,2026-08-07,2026-08-14,Paid
+TXN-00038,2026-04-01,INV-2026-0038,Dell Technologies,Sales,IT Equipment,IT Equipment purchase,5045.97,353.22,5399.19,5399.19,ACH,2026-04-16,2026-04-19,Paid
+TXN-00039,2026-08-19,INV-2026-0039,Microsoft,Sales,Software,Software purchase,1073.59,75.15,1148.74,1148.74,ACH,2026-09-18,2026-09-12,Paid
+TXN-00040,2026-08-09,INV-2026-0040,Adobe,Human Resources,Software,Software purchase,103.43,5.17,108.6,,Check,2026-09-08,,Open
+TXN-00041,2026-07-27,INV-2026-0041,CDW,Finance,IT Equipment,IT Equipment purchase,12500.0,875.0,13375.0,13375.0,Check,2026-09-10,2026-08-30,Paid
+TXN-00042,2026-04-25,INV-2026-0042,FedEx,Finance,Shipping,Shipping purchase,420.95,0.0,420.95,420.95,Wire,2026-05-10,2026-05-19,Paid
+TXN-00043,2026-03-10,INV-2026-0043,Microsoft,Finance,Software,Software purchase,237.7,0.0,237.7,237.7,Corporate Card,2026-04-09,2026-04-23,Paid
+TXN-00044,2026-05-10,INV-2026-0044,FedEx,It,Shipping,Shipping purchase,304.69,0.0,304.69,304.69,Check,2026-06-09,2026-06-03,Paid
+TXN-00045,2026-06-10,INV-2026-0045,Robert Half,Human Resources,Professional Fees,Professional Fees purchase,3001.67,0.0,3001.67,3001.67,ACH,2026-07-25,2026-08-10,Paid
+TXN-00046,2026-04-12,INV-2026-0046,Delta Air Lines,Human Resources,Travel,Travel purchase,872.29,0.0,872.29,872.29,Check,2026-05-12,2026-05-16,Paid
+TXN-00047,2026-06-30,INV-2026-0047,Microsoft,Finance,Software,Software purchase,694.88,0.0,694.88,694.88,ACH,2026-07-15,2026-07-20,Paid
+TXN-00048,2026-03-28,INV-2026-0048,Cintas,Sales,Facilities,Facilities purchase,791.84,39.59,831.43,831.43,Wire,2026-04-27,2026-05-02,Paid
+TXN-00049,2026-02-19,INV-2026-0049,Dell Technologies,It,IT Equipment,IT Equipment purchase,2350.87,164.56,2515.43,2515.43,Check,2026-03-06,2026-03-20,Paid
+TXN-00050,2026-06-19,INV-2026-0050,Delta Air Lines,Sales,Travel,Travel purchase,792.8,0.0,792.8,792.8,ACH,2026-07-19,2026-08-01,Paid
+TXN-00051,2026-04-05,INV-2026-0051,Marriott,Operations,Travel,Travel purchase,299.54,14.98,314.52,,Wire,2026-04-20,,Open
+TXN-00052,2026-08-19,INV-2026-0052,Delta Air Lines,Finance,Travel,Travel purchase,840.68,0.0,840.68,840.68,ACH,2026-09-18,2026-09-10,Paid
+TXN-00053,2026-01-05,INV-2026-0053,Deloitte Consulting,Finance,Professional Fees,Professional Fees purchase,5081.53,254.08,5335.61,,Check,2026-02-19,,Open
+TXN-00054,2026-08-25,INV-2026-0054,Cintas,Human Resources,Facilities,Facilities purchase,288.69,20.21,308.9,308.9,Check,2026-10-09,2026-09-30,Paid
+TXN-00055,2026-08-09,INV-2026-0055,Adobe,Sales,Software,Software purchase,140.68,9.85,150.53,150.53,Corporate Card,2026-09-23,2026-09-16,Paid
+TXN-00056,2026-08-19,INV-2026-0056,UPS,Finance,Shipping,Shipping purchase,373.53,26.15,399.68,399.68,Wire,2026-10-03,2026-10-08,Paid
+TXN-00057,2026-04-01,INV-2026-0057,Microsoft,It,Software,Software purchase,1199.09,0.0,1199.09,1199.09,Check,2026-05-01,2026-05-05,Paid
+TXN-00058,2026-04-27,INV-2026-0058,Delta Air Lines,Finance,Travel,Travel purchase,1090.82,0.0,1090.82,1090.82,Check,2026-05-12,2026-05-24,Paid
+TXN-00059,2026-08-15,INV-2026-0059,Deloitte Consulting,Sales,Professional Fees,Professional Fees purchase,8561.08,428.05,8989.13,8989.13,Check,2026-09-14,2026-09-04,Paid
+TXN-00060,2026-02-18,INV-2026-0060,Enterprise Rent-A-Car,Sales,Travel,Travel purchase,475.23,0.0,475.23,,Check,2026-03-20,,Open
+TXN-00061,2026-06-09,INV-2026-0061,Robert Half,Sales,Professional Fees,Professional Fees purchase,3655.08,0.0,3655.08,3655.08,Corporate Card,2026-07-24,2026-07-23,Paid
+TXN-00062,2026-07-07,INV-2026-0062,Microsoft,Operations,Software,Software purchase,1298.38,90.89,1389.27,1389.27,Corporate Card,2026-08-06,2026-08-16,Paid
+TXN-00063,2026-01-02,INV-2026-0063,Robert Half,Finance,Professional Fees,Professional Fees purchase,2937.99,146.9,3084.89,3084.89,Corporate Card,2026-02-16,2026-03-01,Paid
+TXN-00064,2026-07-31,INV-2026-0064,FedEx,Human Resources,Shipping,Shipping purchase,189.11,0.0,189.11,189.11,Corporate Card,2026-09-14,2026-09-21,Paid
+TXN-00065,2026-05-01,INV-2026-0065,Marriott,Sales,Travel,Travel purchase,460.26,0.0,460.26,460.26,Wire,2026-05-16,2026-05-20,Paid
+TXN-00066,2026-02-12,INV-2026-0066,Deloitte Consulting,Sales,Professional Fees,Professional Fees purchase,3847.71,269.34,4117.05,4117.05,Corporate Card,2026-02-27,2026-02-19,Paid
+TXN-00067,2026-02-25,INV-2026-0067,Marriott,Human Resources,Travel,Travel purchase,382.46,26.77,409.23,,Corporate Card,2026-04-11,,Open
+TXN-00068,2026-06-30,,Adobe,Sales,Software,Software purchase,315.41,22.08,337.49,337.49,Wire,2026-08-14,2026-08-20,Paid
+TXN-00069,2026-03-17,INV-2026-0069,CDW,Sales,IT Equipment,IT Equipment purchase,4317.86,0.0,4317.86,4317.86,Corporate Card,2026-04-16,2026-04-06,Paid
+TXN-00070,2026-08-10,INV-2026-0070,Robert Half,Operations,Professional Fees,Professional Fees purchase,4219.59,0.0,4219.59,,Corporate Card,2026-08-25,,Open
+TXN-00071,2026-03-15,INV-2026-0071,Marriott,Human Resources,Travel,Travel purchase,575.62,40.29,615.91,615.91,ACH,2026-04-29,2026-04-28,Paid
+TXN-00072,2026-01-04,INV-2026-0072,Deloitte Consulting,Operations,Professional Fees,Professional Fees purchase,3517.35,0.0,3517.35,3517.35,Wire,2026-02-18,2026-03-02,Paid
+TXN-00073,2026-08-19,INV-2026-0073,UPS,It,Shipping,Shipping purchase,176.27,8.81,185.08,185.08,Wire,2026-10-03,2026-09-28,Paid
+TXN-00074,2026-01-27,INV-2026-0074,CDW,Operations,IT Equipment,IT Equipment purchase,1829.23,0.0,1829.23,1829.23,Check,2026-03-13,2026-03-22,Paid
+TXN-00075,2026-03-08,INV-2026-0075,Robert Half,Finance,Professional Fees,Professional Fees purchase,2556.54,0.0,2556.54,,Corporate Card,2026-03-23,,Open
+TXN-00076,2026-06-29,INV-2026-0076,Amazon Business,Sales,Office Supplies,Office Supplies purchase,473.33,0.0,473.33,473.33,ACH,2026-07-29,2026-07-30,Paid
+TXN-00077,2026-07-01,INV-2026-0077,CDW,Sales,IT Equipment,IT Equipment purchase,732.17,0.0,732.17,732.17,Wire,2026-07-16,2026-07-24,Paid
+TXN-00078,2026-06-18,INV-2026-0078,Marriott,It,Travel,Travel purchase,444.53,0.0,444.53,444.53,Wire,2026-07-03,2026-07-09,Paid
+TXN-00079,2026-01-27,INV-2026-0079,FedEx,Operations,Shipping,Shipping purchase,106.9,5.35,112.25,112.25,Check,2026-02-11,2026-02-19,Paid
+TXN-00080,2026-07-18,INV-2026-0080,Delta Air Lines,Sales,Travel,Travel purchase,1063.89,74.47,1138.36,1138.36,Wire,2026-09-01,2026-08-21,Paid
+TXN-00081,2026-01-08,INV-2026-0081,CDW,Sales,IT Equipment,IT Equipment purchase,2001.56,0.0,2001.56,,Check,2026-02-22,,Open
+TXN-00082,2026-01-10,INV-2026-0082,Delta Air Lines,Sales,Travel,Travel purchase,355.98,17.8,373.78,373.78,Check,2026-02-24,2026-03-03,Paid
+TXN-00083,2026-05-26,INV-2026-0083,CDW,Human Resources,IT Equipment,IT Equipment purchase,2376.37,0.0,2376.37,2376.37,Wire,2026-06-25,2026-07-07,Paid
+TXN-00084,2026-05-08,INV-2026-0084,UPS,It,Shipping,Shipping purchase,283.7,14.19,297.89,297.89,Corporate Card,2026-06-07,2026-06-18,Paid
+TXN-00085,2026-08-15,INV-2026-0085,Microsoft,It,Software,Software purchase,654.44,0.0,654.44,,Wire,2026-09-29,,Open
+TXN-00086,2026-07-04,INV-2026-0086,Deloitte Consulting,It,Professional Fees,Professional Fees purchase,8074.88,0.0,8074.88,8074.88,Wire,2026-07-19,2026-07-14,Paid
+TXN-00087,2026-07-17,INV-2026-0087,Deloitte Consulting,Finance,Professional Fees,Professional Fees purchase,6111.7,0.0,6111.7,6111.7,ACH,2026-08-01,2026-07-28,Paid
+TXN-00088,2026-01-12,INV-2026-0088,Amazon Business,Human Resources,Office Supplies,Office Supplies purchase,610.54,0.0,610.54,610.54,Check,2026-02-26,2026-02-14,Paid
+TXN-00089,2026-05-08,INV-2026-0089,CDW,Sales,IT Equipment,IT Equipment purchase,1993.31,139.53,2132.84,2132.84,Check,2026-06-07,2026-06-02,Paid
+TXN-00090,2026-04-11,INV-2026-0090,UPS,It,Shipping,Shipping purchase,387.45,0.0,387.45,387.45,Check,2026-05-11,2026-05-14,Paid
+TXN-00091,2026-02-27,INV-2026-0091,Microsoft,Human Resources,Software,Software purchase,1281.09,0.0,1281.09,,Wire,2026-03-29,,Open
+TXN-00092,2026-06-17,INV-2026-0092,Cintas,Finance,Facilities,Facilities purchase,1276.19,0.0,1276.19,1276.19,Check,2026-07-02,2026-07-11,Paid
+TXN-00093,2026-01-25,INV-2026-0093,Delta Air Lines,Operations,Travel,Travel purchase,434.72,0.0,434.72,434.72,ACH,2026-02-24,2026-03-06,Paid
+TXN-00094,2026-02-15,INV-2026-0094,Adobe,Sales,Software,Software purchase,883.82,61.87,945.69,945.69,Check,2026-03-02,2026-02-25,Paid
+TXN-00095,2026-05-15,INV-2026-0095,Adobe,It,Software,Software purchase,654.6,45.82,700.42,719.17,Corporate Card,2026-06-29,2026-06-23,Paid
+TXN-00096,2026-02-08,INV-2026-0096,Microsoft,Finance,Software,Software purchase,626.98,43.89,670.87,670.87,Check,2026-02-23,2026-02-12,Paid
+TXN-00097,2026-08-05,INV-2026-0097,Cintas,Finance,Facilities,Facilities purchase,487.38,24.37,511.75,511.75,Check,2026-09-19,2026-09-08,Paid
+TXN-00098,2026-02-03,INV-2026-0098,Cintas,Sales,Facilities,Facilities purchase,1199.65,0.0,1199.65,1199.65,Check,2026-02-18,2026-02-06,Paid
+TXN-00099,2026-02-14,INV-2026-0099,Office Depot,Operations,Office Supplies,Office Supplies purchase,257.05,0.0,257.05,257.05,Check,2026-03-31,2026-04-11,Paid
+TXN-00100,2026-07-05,INV-2026-0100,Enterprise Rent-A-Car,Finance,Travel,Travel purchase,450.67,0.0,450.67,450.67,Wire,2026-07-20,2026-07-16,Paid
+TXN-00101,2026-01-10,INV-2026-0101,Amazon Business,Human Resources,Office Supplies,Office Supplies purchase,568.02,39.76,607.78,607.78,Check,2026-02-09,2026-02-26,Paid
+TXN-00102,2026-07-23,INV-2026-0102,Delta Air Lines,Operations,Travel,Travel purchase,17850.0,1249.5,19099.5,,Corporate Card,2026-09-06,,Open
+TXN-00103,2026-03-25,INV-2026-0103,Microsoft,Operations,Software,Software purchase,1624.1,0.0,1624.1,1624.1,Check,2026-05-09,2026-05-03,Paid
+TXN-00104,2026-08-11,INV-2026-0104,CDW,Finance,IT Equipment,IT Equipment purchase,2006.37,100.32,2106.69,2106.69,Check,2026-08-26,2026-08-18,Paid
+TXN-00105,2026-03-10,INV-2026-0105,Microsoft,Operations,Software,Software purchase,1281.4,89.7,1371.1,1371.1,ACH,2026-03-25,2026-04-04,Paid
+TXN-00106,2026-02-20,INV-2026-0106,Deloitte Consulting,Human Resources,Professional Fees,Professional Fees purchase,7752.9,542.7,8295.6,8295.6,Corporate Card,2026-03-22,2026-04-03,Paid
+TXN-00107,2026-01-29,INV-2026-0107,Delta Air Lines,Human Resources,Travel,Travel purchase,294.48,0.0,294.48,,ACH,2026-02-28,,Open
+TXN-00108,2026-08-07,INV-2026-0108,Marriott,Operations,Travel,Travel purchase,1330.97,93.17,1424.14,,Check,2026-08-22,,Open
+TXN-00109,2026-06-20,INV-2026-0109,Delta Air Lines,Human Resources,Travel,Travel purchase,663.97,46.48,710.45,710.45,Check,2026-07-20,2026-07-27,Paid
+TXN-00110,2026-03-16,INV-2026-0110,FedEx,It,Shipping,Shipping purchase,120.45,0.0,120.45,120.45,ACH,2026-04-15,2026-04-28,Paid
+TXN-00111,2026-03-29,INV-2026-0111,Enterprise Rent-A-Car,It,Travel,Travel purchase,191.58,0.0,191.58,191.58,ACH,2026-04-28,2026-04-28,Paid
+TXN-00112,2026-02-17,INV-2026-0112,Deloitte Consulting,It,Professional Fees,Professional Fees purchase,7520.25,376.01,7896.26,7896.26,Wire,2026-03-04,2026-03-06,Paid
+TXN-00113,2026-03-07,INV-2026-0113,Deloitte Consulting,Human Resources,Professional Fees,Professional Fees purchase,5849.53,409.47,6259.0,6259.0,Corporate Card,2026-03-22,2026-03-30,Paid
+TXN-00114,2026-06-24,INV-2026-0114,Cintas,Operations,Facilities,Facilities purchase,627.12,0.0,627.12,627.12,ACH,2026-07-24,2026-07-15,Paid
+TXN-00115,2026-05-10,INV-2026-0115,Enterprise Rent-A-Car,Sales,Travel,Travel purchase,431.19,30.18,461.37,461.37,Check,2026-06-09,2026-06-18,Paid
+TXN-00116,2026-07-24,INV-2026-0116,Delta Air Lines,Sales,Travel,Travel purchase,641.55,44.91,686.46,686.46,Corporate Card,2026-09-07,2026-08-30,Paid
+TXN-00117,2026-05-05,INV-2026-0117,UPS,Sales,Shipping,Shipping purchase,427.66,21.38,449.04,449.04,ACH,2026-06-19,2026-06-15,Paid
+TXN-00118,2026-05-17,INV-2026-0118,Office Depot,Sales,Office Supplies,Office Supplies purchase,798.65,0.0,798.65,798.65,Check,2026-06-01,2026-06-08,Paid
+TXN-00119,2026-03-23,INV-2026-0119,CDW,Finance,IT Equipment,IT Equipment purchase,436.21,21.81,458.02,458.02,Wire,2026-05-07,2026-05-16,Paid
+TXN-00120,2026-08-23,INV-2026-0120,Amazon Business,Finance,Office Supplies,Office Supplies purchase,123.73,8.66,132.39,132.39,ACH,2026-09-07,2026-08-27,Paid
+TXN-00121,2026-02-10,INV-2026-0121,Deloitte Consulting,It,Professional Fees,Professional Fees purchase,6929.55,485.07,7414.62,7414.62,ACH,2026-03-27,2026-03-30,Paid
+TXN-00122,2026-02-15,INV-2026-0122,Enterprise Rent-A-Car,Operations,Travel,Travel purchase,324.51,0.0,324.51,,Wire,2026-03-02,,Open
+TXN-00123,2026-06-01,INV-2026-0123,Office Depot,Sales,Office Supplies,Office Supplies purchase,119.14,5.96,125.1,125.1,Wire,2026-06-16,2026-06-21,Paid
+TXN-00124,2026-08-22,INV-2026-0124,Grainger,It,Facilities,Facilities purchase,1698.39,84.92,1783.31,,Wire,2026-09-21,,Open
+TXN-00125,2026-08-09,INV-2026-0125,FedEx,Operations,Shipping,Shipping purchase,490.36,0.0,490.36,,Wire,2026-09-08,,Open
+TXN-00126,2026-04-06,INV-2026-0126,Delta Air Lines,Sales,Travel,Travel purchase,963.37,0.0,963.37,963.37,Corporate Card,2026-05-21,2026-06-06,Paid
+TXN-00127,2026-02-17,INV-2026-0127,Amazon Business,Operations,Office Supplies,Office Supplies purchase,1151.99,0.0,1151.99,1151.99,Corporate Card,2026-04-03,2026-04-21,Paid
+TXN-00128,2026-06-13,INV-2026-0128,Cintas,It,Facilities,Facilities purchase,1228.46,61.42,1289.88,1289.88,Corporate Card,2026-06-28,2026-06-23,Paid
+TXN-00129,2026-03-23,INV-2026-0129,Dell Technologies,Human Resources,IT Equipment,IT Equipment purchase,1636.8,0.0,1636.8,1636.8,Check,2026-04-07,2026-04-02,Paid
+TXN-00130,2026-05-14,INV-2026-0130,Dell Technologies,Operations,IT Equipment,IT Equipment purchase,4108.32,0.0,4108.32,4108.32,Check,2026-06-28,2026-07-12,Paid
+TXN-00131,2026-02-09,INV-2026-0131,Microsoft,Human Resources,Software,Software purchase,403.71,0.0,403.71,403.71,Wire,2026-03-26,2026-03-25,Paid
+TXN-00132,2026-03-09,INV-2026-0132,Cintas,Sales,Facilities,Facilities purchase,1147.85,57.39,1205.24,1205.24,Check,2026-04-23,2026-04-13,Paid
+TXN-00133,2026-02-20,INV-2026-0133,Grainger,It,Facilities,Facilities purchase,949.46,66.46,1015.92,1015.92,ACH,2026-04-06,2026-03-29,Paid
+TXN-00134,2026-01-12,INV-2026-0134,Cintas,Sales,Facilities,Facilities purchase,867.65,0.0,867.65,867.65,Wire,2026-02-26,2026-03-15,Paid
+TXN-00135,2026-01-13,INV-2026-0135,Enterprise Rent-A-Car,Operations,Travel,Travel purchase,613.3,30.66,643.96,643.96,Corporate Card,2026-01-28,2026-02-09,Paid
+TXN-00136,2026-06-15,INV-2026-0136,Dell Technologies,Finance,IT Equipment,IT Equipment purchase,1008.88,0.0,1008.88,1008.88,Check,2026-07-30,2026-08-01,Paid
+TXN-00137,2026-03-15,INV-2026-0137,Office Depot,Operations,Office Supplies,Office Supplies purchase,202.84,14.2,217.04,217.04,Corporate Card,2026-04-14,2026-04-29,Paid
+TXN-00138,2026-01-27,INV-2026-0138,Dell Technologies,Finance,IT Equipment,IT Equipment purchase,5677.69,0.0,5677.69,5677.69,Corporate Card,2026-03-13,2026-03-18,Paid
+TXN-00139,2026-08-25,INV-2026-0139,Robert Half,Operations,Professional Fees,Professional Fees purchase,780.92,54.66,835.58,835.58,Check,2026-09-09,2026-09-17,Paid
+TXN-00140,2026-01-06,INV-2026-0140,UPS,Sales,Shipping,Shipping purchase,462.06,0.0,462.06,462.06,ACH,2026-02-05,2026-02-12,Paid
+TXN-00141,2026-01-31,INV-2026-0141,Office Depot,Human Resources,Office Supplies,Office Supplies purchase,709.35,0.0,709.35,709.35,Wire,2026-03-02,2026-02-19,Paid
+TXN-00142,2026-02-15,INV-2026-0142,Office Depot,It,Office Supplies,Office Supplies purchase,327.28,22.91,350.19,350.19,ACH,2026-04-01,2026-04-03,Paid
+TXN-00143,2026-07-29,INV-2026-0143,UPS,It,Shipping,Shipping purchase,372.83,26.1,398.93,398.93,Wire,2026-08-13,2026-08-24,Paid
+TXN-00144,2026-08-12,INV-2026-0144,Cintas,It,Facilities,Facilities purchase,1211.91,0.0,1211.91,1211.91,Corporate Card,2026-09-26,2026-10-01,Paid
+TXN-00145,2026-02-07,,Adobe,Sales,Software,Software purchase,448.62,22.43,471.05,471.05,Corporate Card,2026-03-09,2026-03-14,Paid
+TXN-00146,2026-04-24,INV-2026-0146,Robert Half,Sales,Professional Fees,Professional Fees purchase,3310.0,0.0,3310.0,3310.0,Check,2026-06-08,2026-06-11,Paid
+TXN-00147,2026-06-16,INV-2026-0147,FedEx,Finance,Shipping,Shipping purchase,67.38,4.72,72.1,72.1,ACH,2026-07-01,2026-07-04,Paid
+TXN-00148,2026-01-10,INV-2026-0148,Adobe,Human Resources,Software,Software purchase,697.15,34.86,732.01,732.01,Wire,2026-01-25,2026-01-14,Paid
+TXN-00149,2026-08-22,INV-2026-0149,Office Depot,Human Resources,Office Supplies,Office Supplies purchase,700.44,0.0,700.44,700.44,Corporate Card,2026-09-06,2026-08-26,Paid
+TXN-00150,2026-08-17,INV-2026-0150,Robert Half,Operations,Professional Fees,Professional Fees purchase,3357.55,235.03,3592.58,3592.58,Corporate Card,2026-10-01,2026-10-02,Paid
+TXN-00151,2026-01-08,INV-2026-0151,Delta Air Lines,Finance,Travel,Travel purchase,447.72,22.39,470.11,470.11,Corporate Card,2026-01-23,2026-02-07,Paid
+TXN-00152,2026-05-29,INV-2026-0152,Office Depot,Sales,Office Supplies,Office Supplies purchase,743.02,52.01,795.03,795.03,Wire,2026-06-13,2026-06-13,Paid
+TXN-00153,2026-01-13,INV-2026-0153,Office Depot,Human Resources,Office Supplies,Office Supplies purchase,141.07,0.0,141.07,141.07,Corporate Card,2026-02-12,2026-02-07,Paid
+TXN-00154,2026-06-19,INV-2026-0154,Office Depot,Sales,Travel,Travel purchase,538.87,0.0,538.87,538.87,ACH,2026-08-03,2026-07-22,Paid
+TXN-00155,2026-04-22,INV-2026-0155,CDW,It,IT Equipment,IT Equipment purchase,2924.52,0.0,2924.52,2924.52,Check,2026-05-22,2026-05-15,Paid
+TXN-00156,2026-07-17,INV-2026-0156,Microsoft,Human Resources,Software,Software purchase,1518.94,75.95,1594.89,1594.89,Check,2026-08-16,2026-08-15,Paid
+TXN-00157,2026-05-22,INV-2026-0157,Dell Technologies,Human Resources,IT Equipment,IT Equipment purchase,1411.14,0.0,1411.14,1411.14,Wire,2026-06-06,2026-06-17,Paid
+TXN-00158,2026-02-07,INV-2026-0158,Marriott,Sales,Travel,Travel purchase,283.01,0.0,283.01,283.01,ACH,2026-03-24,2026-03-12,Paid
+TXN-00159,2026-05-30,INV-2026-0159,Cintas,Human Resources,Facilities,Facilities purchase,975.57,68.29,1043.86,1043.86,Wire,2026-06-29,2026-06-19,Paid
+TXN-00160,2026-07-23,INV-2026-0160,Cintas,Finance,Facilities,Facilities purchase,997.1,0.0,997.1,997.1,Wire,2026-09-06,2026-08-28,Paid
+TXN-00161,2026-06-20,INV-2026-0161,FedEx,Sales,Shipping,Shipping purchase,368.27,0.0,368.27,368.27,Wire,2026-07-05,2026-06-23,Paid
+TXN-00162,2026-01-20,INV-2026-0162,Office Depot,Finance,Office Supplies,Office Supplies purchase,102.9,5.15,108.05,,Corporate Card,2026-02-04,,Open
+TXN-00163,2026-01-07,INV-2026-0163,Adobe,Human Resources,Software,Software purchase,331.04,0.0,331.04,331.04,Check,2026-01-22,2026-01-13,Paid
+TXN-00164,2026-08-26,INV-2026-0164,CDW,Sales,IT Equipment,IT Equipment purchase,1022.41,0.0,1022.41,1022.41,Check,2026-09-25,2026-09-17,Paid
+TXN-00165,2026-02-11,INV-2026-0165,Dell Technologies,Sales,IT Equipment,IT Equipment purchase,3300.73,0.0,3300.73,3300.73,Corporate Card,2026-03-28,2026-03-29,Paid
+TXN-00166,2026-04-10,INV-2026-0166,Adobe,It,Software,Software purchase,847.46,0.0,847.46,847.46,Check,2026-05-10,2026-05-11,Paid
+TXN-00167,2026-04-12,INV-2026-0167,Enterprise Rent-A-Car,Human Resources,Travel,Travel purchase,305.95,0.0,305.95,205.95,Corporate Card,2026-04-27,2026-05-14,Paid
+TXN-00168,2026-01-17,INV-2026-0168,Office Depot,Human Resources,Office Supplies,Office Supplies purchase,689.04,48.23,737.27,737.27,Wire,2026-02-16,2026-03-05,Paid
+TXN-00169,2026-01-08,INV-2026-0169,Grainger,Operations,Facilities,Facilities purchase,1692.83,0.0,1692.83,,Check,2026-02-22,,Open
+TXN-00170,2026-07-05,INV-2026-0170,UPS,It,Shipping,Shipping purchase,542.48,0.0,542.48,542.48,Check,2026-07-20,2026-07-08,Paid
+TXN-00171,2026-07-16,INV-2026-0171,Marriott,Finance,Travel,Travel purchase,587.91,0.0,587.91,587.91,ACH,2026-08-30,2026-08-24,Paid
+TXN-00172,2026-06-06,INV-2026-0172,Marriott,It,Travel,Travel purchase,14999.99,1050.0,16049.99,16049.99,Corporate Card,2026-07-06,2026-07-12,Paid
+TXN-00173,2026-05-08,INV-2026-0173,Marriott,Finance,Travel,Travel purchase,190.07,0.0,190.07,,Corporate Card,2026-06-07,,Open
+TXN-00174,2026-03-06,INV-2026-0174,Delta Air Lines,Sales,Travel,Travel purchase,700.34,0.0,700.34,700.34,ACH,2026-04-05,2026-04-16,Paid
+TXN-00175,2026-06-17,INV-2026-0175,Robert Half,Sales,Professional Fees,Professional Fees purchase,3302.02,231.14,3533.16,3533.16,Corporate Card,2026-07-17,2026-07-18,Paid
+TXN-00176,2026-05-03,INV-2026-0176,Office Depot,Finance,Office Supplies,Office Supplies purchase,114.84,0.0,114.84,114.84,ACH,2026-06-17,2026-06-13,Paid
+TXN-00177,2026-04-09,INV-2026-0177,Enterprise Rent-A-Car,Finance,Travel,Travel purchase,402.73,0.0,402.73,402.73,Check,2026-04-24,2026-04-23,Paid
+TXN-00178,2026-03-13,INV-2026-0178,CDW,Operations,IT Equipment,IT Equipment purchase,1500.82,0.0,1500.82,1500.82,Corporate Card,2026-04-12,2026-04-13,Paid
+TXN-00179,2026-06-01,INV-2026-0179,Grainger,Sales,Facilities,Facilities purchase,237.9,11.9,249.8,249.8,ACH,2026-07-01,2026-07-07,Paid
+TXN-00180,2026-03-29,INV-2026-0180,Microsoft,Sales,Software,Software purchase,1674.52,0.0,1674.52,1674.52,ACH,2026-05-13,2026-05-14,Paid
+TXN-00181,2026-08-09,INV-2026-0055,Adobe,Sales,Software,Software purchase,140.68,9.85,150.53,150.53,Corporate Card,2026-09-23,2026-09-16,Paid
+TXN-00182,2026-03-23,INV-2026-0129,Dell Technologies,Human Resources,IT Equipment,IT Equipment purchase,1636.8,0.0,1636.8,1626.8,Check,2026-04-07,2026-04-02,Paid
